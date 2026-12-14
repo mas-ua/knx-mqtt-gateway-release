@@ -1,6 +1,6 @@
 {
   "name": "ESP32-KNX to MQTT Gateway",
-  "version": "v2026.12.14-1825",
+  "version": "v1.0.1",
   "new_install_prompt_erase": true,
   "builds": [
     {
