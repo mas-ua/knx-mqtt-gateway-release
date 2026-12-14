@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESP32-KNX to MQTT Gateway — Веб-установщик</title>
+  <script type="module" src="https://unpkg.com"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 650px; margin: 50px auto; padding: 0 20px; line-height: 1.6; color: #222; }
+    .card { border: 1px solid #ddd; border-radius: 12px; padding: 24px; background: #fafafa; }
+    h1 { margin-top: 0; font-size: 1.5rem; }
+    .note { font-size: 0.9rem; color: #555; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>ESP32-KNX to MQTT Gateway (TP-UART)</h1>
+    <p>Подключите плату <strong>ESP32</strong> к компьютеру по USB-кабелю и нажмите кнопку ниже для установки актуальной прошивки.</p>
+    
+    <esp-web-install-button manifest="./manifest.json"></esp-web-install-button>
+    
+    <p class="note">
+      ⚠️ Работает в браузерах <strong>Google Chrome</strong>, <strong>Microsoft Edge</strong> и <strong>Opera</strong>.<br>
+      Если установка не начинается, зажмите кнопку <strong>BOOT</strong> на плате в момент подключения.
+    </p>
+  </div>
+</body>
+</html>
